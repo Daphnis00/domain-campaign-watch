@@ -1,0 +1,27 @@
+:root{--fg:#1f2430;--muted:#5d6573;--bg:#fbfaf7;--card:#fff;--line:#e6e2da;--accent:#2f6f6a;--accent-weak:#e5f0ee;--warn:#8a5a00;--warn-bg:#fff6e0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.85 "Hiragino Sans","Noto Sans JP","Yu Gothic UI",system-ui,sans-serif}
+a{color:var(--accent)}
+.ad{background:var(--warn-bg);color:var(--warn);font-size:13px;text-align:center;padding:6px 12px;border-bottom:1px solid #f0dfb5}
+header.site{border-bottom:1px solid var(--line);background:var(--card)}
+header.site .in{max-width:860px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:12px}
+header.site img{width:40px;height:40px;border-radius:50%}
+header.site a.brand{font-weight:700;color:var(--fg);text-decoration:none;font-size:17px}
+main{max-width:860px;margin:0 auto;padding:28px 20px 56px}
+h1{font-size:26px;line-height:1.45;margin:6px 0 18px}
+h2{font-size:21px;margin:40px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--accent-weak)}
+h3{font-size:18px;margin:28px 0 8px}
+.meta{color:var(--muted);font-size:13px}
+blockquote{margin:16px 0;padding:10px 16px;background:var(--accent-weak);border-left:4px solid var(--accent);border-radius:4px}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:14px 0;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top;text-align:left}
+th{background:#f3f1ec}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+a[rel~=sponsored]{display:inline-block;margin:4px 0;padding:10px 16px;background:var(--accent);color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+a[rel~=sponsored]::after{content:" ↗";font-weight:400}
+.cards{display:grid;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card a{font-weight:700;text-decoration:none}
+footer{border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer .in{max-width:860px;margin:0 auto;padding:20px}

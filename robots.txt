@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://daphnis00.github.io/domain-campaign-watch/sitemap.xml
